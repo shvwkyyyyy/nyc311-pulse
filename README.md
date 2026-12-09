@@ -109,7 +109,7 @@ nyc311-pulse/
 - **Spark path:** `hdfs://localhost:9000/nyc311/raw/nyc311_2025.csv`
 
 **To load the data on your own machine** (HDFS runs per machine):
-1. Get `nyc311_2025.csv` (run the fetch script, or use the shared Drive link).
+1. Get `nyc311_2025.csv` by running the fetch script (see "Downloading the data" below).
 2. Start HDFS from an Administrator CMD: `cd C:\hadoop\sbin` then `start-dfs.cmd`
 3. `hdfs dfs -mkdir -p /nyc311/raw`
 4. `hdfs dfs -put "<path>\nyc311_2025.csv" /nyc311/raw/`
@@ -137,7 +137,6 @@ python src\etl\fetch_nyc311_2025.py
 - If the repository is inside OneDrive, pause OneDrive syncing first so the 2.4 GB file is not uploaded.
 - The CSV is ignored by git (see `.gitignore`), so never commit it.
 
-Shortcut: instead of downloading, copy `nyc311_2025.csv` from the shared Drive link into `data/raw/`.
 
 ## 5. Project Roadmap
 
