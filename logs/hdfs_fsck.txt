@@ -1,0 +1,60 @@
+﻿FSCK started by Farah (auth:SIMPLE) from /127.0.0.1 for path /nyc311/raw/nyc311_2025.csv at Wed Dec 09 02:28:04 EET 2026
+
+/nyc311/raw/nyc311_2025.csv 2549697290 bytes, replicated: replication=1, 19 block(s):  OK
+0. BP-273872782-192.168.1.3-1791758875156:blk_1073741828_1005 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+1. BP-273872782-192.168.1.3-1791758875156:blk_1073741829_1006 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+2. BP-273872782-192.168.1.3-1791758875156:blk_1073741830_1007 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+3. BP-273872782-192.168.1.3-1791758875156:blk_1073741831_1008 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+4. BP-273872782-192.168.1.3-1791758875156:blk_1073741832_1009 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+5. BP-273872782-192.168.1.3-1791758875156:blk_1073741833_1010 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+6. BP-273872782-192.168.1.3-1791758875156:blk_1073741834_1011 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+7. BP-273872782-192.168.1.3-1791758875156:blk_1073741835_1012 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+8. BP-273872782-192.168.1.3-1791758875156:blk_1073741836_1013 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+9. BP-273872782-192.168.1.3-1791758875156:blk_1073741837_1014 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+10. BP-273872782-192.168.1.3-1791758875156:blk_1073741838_1015 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+11. BP-273872782-192.168.1.3-1791758875156:blk_1073741839_1016 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+12. BP-273872782-192.168.1.3-1791758875156:blk_1073741840_1017 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+13. BP-273872782-192.168.1.3-1791758875156:blk_1073741841_1018 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+14. BP-273872782-192.168.1.3-1791758875156:blk_1073741842_1019 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+15. BP-273872782-192.168.1.3-1791758875156:blk_1073741843_1020 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+16. BP-273872782-192.168.1.3-1791758875156:blk_1073741844_1021 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+17. BP-273872782-192.168.1.3-1791758875156:blk_1073741845_1022 len=134217728 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+18. BP-273872782-192.168.1.3-1791758875156:blk_1073741846_1023 len=133778186 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-474dec10-0d2c-4d0b-b7dc-d8d4ebb33c36,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	2549697290 B
+ Total files:	1
+ Total blocks (validated):	19 (avg. block size 134194594 B)
+ Minimally replicated blocks:	19 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+FSCK ended at Wed Dec 09 02:28:04 EET 2026 in 2 milliseconds
+
+
+The filesystem under path '/nyc311/raw/nyc311_2025.csv' is HEALTHY

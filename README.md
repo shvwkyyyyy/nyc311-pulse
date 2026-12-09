@@ -102,6 +102,43 @@ nyc311-pulse/
 
 ---
 
+## HDFS Storage (Task 1)
+
+- **Data:** NYC 311 Service Requests, year 2025 only (3,655,759 rows, 2.37 GB), downloaded with `src/etl/fetch_nyc311_2025.py`
+- **HDFS path:** `/nyc311/raw/nyc311_2025.csv` (19 blocks of 128 MB, replication 1, HEALTHY)
+- **Spark path:** `hdfs://localhost:9000/nyc311/raw/nyc311_2025.csv`
+
+**To load the data on your own machine** (HDFS runs per machine):
+1. Get `nyc311_2025.csv` (run the fetch script, or use the shared Drive link).
+2. Start HDFS from an Administrator CMD: `cd C:\hadoop\sbin` then `start-dfs.cmd`
+3. `hdfs dfs -mkdir -p /nyc311/raw`
+4. `hdfs dfs -put "<path>\nyc311_2025.csv" /nyc311/raw/`
+5. Check: `hdfs dfs -ls -h /nyc311/raw` (expect 2.4 G)
+
+Full details, numbers and screenshots: [docs/hdfs_storage.md](docs/hdfs_storage.md) and [docs/hdfs_screenshots.pdf](docs/hdfs_screenshots.pdf).
+
+
+
+### Downloading the data (API script)
+
+`src/etl/fetch_nyc311_2025.py` downloads all 2025 NYC 311 requests from the NYC Open Data API, one request per day, into `data/raw/nyc311_2025.csv` (44 columns, about 3.66M rows, 2.4 GB).
+
+```bat
+pip install requests
+python src\etl\fetch_nyc311_2025.py
+```
+
+- Run it **from the repository root**, because the output path is relative.
+- It takes about 15-30 minutes. `[Retry ...]` messages (HTTP 503, timeouts) are normal, the script retries by itself.
+- **Running it again overwrites the file** and starts from 2025-01-01.
+- If your internet drops and the script stops, resume from the last day printed + 1:
+  `python src\etl\fetch_nyc311_2025.py 2025-07-12` (appends to the existing file).
+- Optional: a free NYC Open Data app token makes the server faster. `set NYC_OPEN_DATA_APP_TOKEN=<token>` before running.
+- If the repository is inside OneDrive, pause OneDrive syncing first so the 2.4 GB file is not uploaded.
+- The CSV is ignored by git (see `.gitignore`), so never commit it.
+
+Shortcut: instead of downloading, copy `nyc311_2025.csv` from the shared Drive link into `data/raw/`.
+
 ## 5. Project Roadmap
 
 - [x] **Task 1 — Problem Definition & HDFS:** Define the problem and project scope, set up Hadoop/HDFS, and store the dataset in HDFS.
