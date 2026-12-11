@@ -1,0 +1,42 @@
+# Apache Spark & HDFS Configuration for NYC 311 Pulse
+app:
+  name: "NYC311_Pulse_Cleaning_And_Parquet_ETL"
+  master: "local[*]"
+  log_level: "WARN"
+
+spark:
+  driver_memory: "4g"
+  executor_memory: "4g"
+  sql_shuffle_partitions: 16
+  sql_parquet_compression_codec: "snappy"
+  sql_sources_partitionOverwriteMode: "dynamic"
+  sql_legacy_timeParserPolicy: "CORRECTED"
+
+hdfs:
+  default_fs: "hdfs://localhost:9000"
+  raw_csv_path: "hdfs://localhost:9000/nyc311/raw/nyc311_2025.csv"
+  processed_base_path: "hdfs://localhost:9000/nyc311/processed"
+  cleaned_main_path: "hdfs://localhost:9000/nyc311/processed/nyc311_2025_cleaned"
+  domains_base_path: "hdfs://localhost:9000/nyc311/processed/domains"
+
+local:
+  raw_csv_path: "data/raw/nyc311_2025.csv"
+  processed_base_path: "data/processed"
+  cleaned_main_path: "data/processed/nyc311_2025_cleaned"
+  domains_base_path: "data/processed/domains"
+
+cleaning:
+  missing_tokens:
+    - ""
+    - "unspecified"
+    - "n/a"
+    - "na"
+    - "0 unspecified"
+  coordinate_bounds:
+    latitude_min: 40.4
+    latitude_max: 41.0
+    longitude_min: -74.3
+    longitude_max: -73.6
+  partition_columns:
+    - "year"
+    - "month"

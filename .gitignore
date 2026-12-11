@@ -1,7 +1,22 @@
+# Large raw and processed datasets (never commit to Git)
 data/raw/*
 data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
 *.csv
 *.parquet
 *.zip
+
+# Python & Jupyter artifacts
 __pycache__/
+*.py[cod]
+.venv/
+venv/
 .ipynb_checkpoints/
+
+# Spark & Hadoop temporary / CRC files
+metastore_db/
+derby.log
+spark-warehouse/
+*.crc
+._*

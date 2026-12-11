@@ -1,0 +1,75 @@
+NYC 311 Pulse (2025) - Task 2 Cleaning, Domain Separation & Parquet ETL Report
+===============================================================================
+Execution Date  : 2026-12-11
+Input Source    : hdfs://localhost:9000/nyc311/raw/nyc311_2025.csv (2,549,693,638 bytes / 2.37 GB)
+Output Target   : hdfs://localhost:9000/nyc311/processed/ (and local data/processed/)
+Compression     : Apache Parquet (Snappy)
+
+1. DATA QUALITY AUDIT SUMMARY
+-----------------------------
+Total Rows                      : 3,655,759
+Unique Keys (unique_key)        : 3,655,759
+Duplicate Keys                  : 0
+Invalid Created Dates           : 0
+Invalid Date Order Fixed        : 916 (closed_date < created_date -> set to NULL)
+borough == park_borough Match   : 3,655,759 / 3,655,759 (100.00%)
+Out-of-Bounds Latitude          : 0 (NYC bounds: 40.4 to 41.0)
+Out-of-Bounds Longitude         : 0 (NYC bounds: -74.3 to -73.6)
+
+2. HIDDEN MISSING TOKENS NORMALIZED TO NULL
+-------------------------------------------
+Tokens (case-insensitive, trimmed): "", "unspecified", "n/a", "na", "0 unspecified"
+
+3. OUTPUT PARQUET DATASETS (ZERO DOMAIN DATA LOSS)
+--------------------------------------------------
+Dataset                                 |      Rows | Columns | Size (MB) | Partitioning / Layout
+----------------------------------------+-----------+---------+-----------+-------------------------
+nyc311_2025_cleaned (Main)              | 3,655,759 |      24 |    252.63 | Partitioned by year/month (12 partitions)
+domains/vehicle_complaints              |   157,996 |      27 |     11.08 | Single Parquet (vehicle_type)
+domains/taxi_complaints                 |    36,225 |      29 |      2.66 | Single Parquet (taxi_company_borough, taxi_pick_up_location, vehicle_type)
+domains/bridge_highway_complaints       |    18,970 |      30 |      0.82 | Single Parquet (bridge_highway_name/direction/segment, road_ramp)
+domains/park_facility_complaints        |    16,878 |      27 |      1.11 | Single Parquet (park_facility_name)
+domains/dsny_graffiti_sla               |    16,614 |      27 |      1.03 | Single Parquet (due_date)
+domains/dsny_derelict_vehicles          |    11,783 |      27 |      0.72 | Single Parquet (facility_type)
+----------------------------------------+-----------+---------+-----------+-------------------------
+TOTAL PARQUET STORAGE                   |           |         |    270.05 | ~89.4% smaller than 2.37 GB CSV
+
+4. 2025 DATASET SNAPSHOT (CLEANED)
+----------------------------------
+Top Boroughs:
+  BROOKLYN      : 1,078,420 (29.50%)
+  QUEENS        :   878,290 (24.02%)
+  BRONX         :   836,872 (22.89%)
+  MANHATTAN     :   725,221 (19.84%)
+  STATEN ISLAND :   134,348 ( 3.67%)
+  NULL/UNKNOWN  :     2,608 ( 0.07%)
+
+Top 5 Agencies:
+  NYPD  : 1,717,594 (46.98%)
+  HPD   :   774,590 (21.19%)
+  DSNY  :   326,780 ( 8.94%)
+  DOT   :   212,103 ( 5.80%)
+  DEP   :   197,805 ( 5.41%)
+
+Top 5 Complaint Types:
+  Illegal Parking         : 577,257 (15.79%)
+  Noise - Residential     : 463,349 (12.67%)
+  HEAT/HOT WATER          : 315,948 ( 8.64%)
+  Noise - Street/Sidewalk : 173,049 ( 4.73%)
+  Blocked Driveway        : 172,723 ( 4.72%)
+
+Status Breakdown:
+  Closed      : 3,603,991 (98.58%)
+  In Progress :    38,831 ( 1.06%)
+  Open        :     4,871 ( 0.13%)
+  Pending     :     4,318 ( 0.12%)
+  Assigned    :     2,969 ( 0.08%)
+  Started     :       608 ( 0.02%)
+  NULL        :       171 ( 0.00%)
+
+Submission Channels:
+  ONLINE  : 1,564,744 (42.80%)
+  PHONE   :   969,513 (26.52%)
+  MOBILE  :   856,058 (23.42%)
+  UNKNOWN :   264,132 ( 7.23%)
+  OTHER   :     1,312 ( 0.04%)

@@ -1,0 +1,39 @@
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains/bridge_highway_complaints
+-rw-r--r--   1 youse supergroup    843.4 K 2026-12-11 15:40 /nyc311/processed/domains/bridge_highway_complaints/bridge_highway_complaints.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains/dsny_derelict_vehicles
+-rw-r--r--   1 youse supergroup    739.1 K 2026-12-11 15:40 /nyc311/processed/domains/dsny_derelict_vehicles/dsny_derelict_vehicles.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains/dsny_graffiti_sla
+-rw-r--r--   1 youse supergroup      1.0 M 2026-12-11 15:40 /nyc311/processed/domains/dsny_graffiti_sla/dsny_graffiti_sla.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains/park_facility_complaints
+-rw-r--r--   1 youse supergroup      1.1 M 2026-12-11 15:40 /nyc311/processed/domains/park_facility_complaints/park_facility_complaints.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains/taxi_complaints
+-rw-r--r--   1 youse supergroup      2.7 M 2026-12-11 15:40 /nyc311/processed/domains/taxi_complaints/taxi_complaints.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/domains/vehicle_complaints
+-rw-r--r--   1 youse supergroup     11.1 M 2026-12-11 15:40 /nyc311/processed/domains/vehicle_complaints/vehicle_complaints.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=1
+-rw-r--r--   1 youse supergroup     22.3 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=1/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=10
+-rw-r--r--   1 youse supergroup     23.2 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=10/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=11
+-rw-r--r--   1 youse supergroup     20.9 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=11/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=12
+-rw-r--r--   1 youse supergroup     22.2 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=12/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=2
+-rw-r--r--   1 youse supergroup     17.6 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=2/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=3
+-rw-r--r--   1 youse supergroup     19.7 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=3/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=4
+-rw-r--r--   1 youse supergroup     19.3 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=4/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=5
+-rw-r--r--   1 youse supergroup     21.0 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=5/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=6
+-rw-r--r--   1 youse supergroup     21.6 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=6/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=7
+-rw-r--r--   1 youse supergroup     22.4 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=7/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=8
+-rw-r--r--   1 youse supergroup     21.4 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=8/data_0.parquet
+drwxr-xr-x   - youse supergroup          0 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=9
+-rw-r--r--   1 youse supergroup     21.2 M 2026-12-11 15:40 /nyc311/processed/nyc311_2025_cleaned/year=2025/month=9/data_0.parquet
